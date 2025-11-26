@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+motor
+paho-mqtt
+python-multipart
+google-genai
+python-dotenv
+pydantic
+email-validator
+uvloop
+httptools
